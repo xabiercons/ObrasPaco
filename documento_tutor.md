@@ -635,8 +635,8 @@ Desde v6.8, cuando cualquier petición a Supabase devuelve `401 JWT expired`, la
 
 | Usuario | Email | Contraseña |
 |---|---|---|
-| Admin (Paco) | paco@excavaciones.com | pacoexcavaciones_2026 |
-| Operario | operario@excavaciones.com | operarioexcavaciones_2026 |
+| Admin (Paco) | paco@excavaciones.com | No se guarda aquí |
+| Operario | Usuario borrado el 23/12/2026 | — |
 
 ---
 
